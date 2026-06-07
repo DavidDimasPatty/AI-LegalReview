@@ -1,0 +1,8 @@
+Jalankan Backend (FastAPI):
+cd backend
+.\venv\Scripts\Activate.ps1
+python main.py
+
+Jalankan Frontend (Next.js):
+cd frontend
+npm run dev

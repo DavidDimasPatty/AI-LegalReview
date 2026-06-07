@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Legal Review - Analisis Kontrak</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <!-- PDF.js library for client‑side PDF parsing -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.14.305/pdf.min.js"></script>
+  <script>pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.14.305/pdf.worker.min.js';</script>
+</head>
+<body>
+  <header class="header">
+    <h1>AI Legal Review – Analisis Kontrak Indonesia</h1>
+  </header>
+  <main class="container">
+    <section class="card input-card">
+      <h2>Masukkan Teks Kontrak</h2>
+      <textarea id="contractInput" placeholder="Tempel teks kontrak di sini..." rows="12"></textarea>
+      <div class="file-group">
+        <input type="file" id="fileInput" accept=".txt,.pdf" class="file-input" />
+        <label for="fileInput" class="file-label">Unggah File Kontrak (TXT / PDF)</label>
+      </div>
+      <button id="analyzeBtn" class="btn-primary">Analisis</button>
+    </section>
+    <section class="card output-card" id="resultSection" style="display:none;">
+      <h2>Hasil Analisis</h2>
+      <div id="resultContainer"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
